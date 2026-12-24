@@ -1,5 +1,8 @@
 <?xml version="1.0" ?>
 <tv generator-info-name="clickthecity" generator-info-url="https://www.clickthecity.com">
+  <channel id="a2z">
+    <display-name>a2z</display-name>
+  </channel>
   <channel id="anc">
     <display-name>anc</display-name>
   </channel>
@@ -11,6 +14,15 @@
   </channel>
   <channel id="cinema-one">
     <display-name>cinema-one</display-name>
+  </channel>
+  <channel id="gma">
+    <display-name>gma</display-name>
+  </channel>
+  <channel id="gtv">
+    <display-name>gtv</display-name>
+  </channel>
+  <channel id="ibc-tv-13">
+    <display-name>ibc-tv-13</display-name>
   </channel>
   <channel id="jeepney-tv">
     <display-name>jeepney-tv</display-name>
@@ -24,6 +36,9 @@
   <channel id="pbo">
     <display-name>pbo</display-name>
   </channel>
+  <channel id="ptv">
+    <display-name>ptv</display-name>
+  </channel>
   <channel id="solar-flix">
     <display-name>solar-flix</display-name>
   </channel>
@@ -33,148 +48,1030 @@
   <channel id="viva-cinema">
     <display-name>viva-cinema</display-name>
   </channel>
-  <programme channel="anc" start="20261225000000 +0800" stop="20261225003000 +0800">
-    <title>The World Tonight</title>
+  <programme channel="a2z" start="20261225050000 +0800" stop="20261225060000 +0800">
+    <title>Shuffle</title>
   </programme>
-  <programme channel="anc" start="20261225003000 +0800" stop="20261225010000 +0800">
-    <title>Women of Style</title>
+  <programme channel="a2z" start="20261225060000 +0800" stop="20261225070000 +0800">
+    <title>Bro. Eddie Villanueva Classics</title>
   </programme>
-  <programme channel="anc" start="20261225010000 +0800" stop="20261225020000 +0800">
+  <programme channel="a2z" start="20261225070000 +0800" stop="20261225080000 +0800">
+    <title>A2Z School Anywhere</title>
+  </programme>
+  <programme channel="a2z" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title>Superbook S5</title>
+  </programme>
+  <programme channel="a2z" start="20261225083000 +0800" stop="20261225093000 +0800">
+    <title>Magandang Buhay</title>
+  </programme>
+  <programme channel="a2z" start="20261225093000 +0800" stop="20261225100000 +0800">
+    <title>Oh My Gan!</title>
+  </programme>
+  <programme channel="a2z" start="20261225100000 +0800" stop="20261225120000 +0800">
+    <title>Blockbuster Sa Umaga</title>
+  </programme>
+  <programme channel="a2z" start="20261225120000 +0800" stop="20261225143000 +0800">
+    <title>It's Showtime</title>
+  </programme>
+  <programme channel="a2z" start="20261225143000 +0800" stop="20261225151500 +0800">
+    <title>Mommy Guard</title>
+  </programme>
+  <programme channel="a2z" start="20261225151500 +0800" stop="20261225160000 +0800">
+    <title>What Lies Beneath</title>
+  </programme>
+  <programme channel="a2z" start="20261225160000 +0800" stop="20261225173000 +0800">
+    <title>Afternoon Zinema</title>
+  </programme>
+  <programme channel="a2z" start="20261225173000 +0800" stop="20261225174500 +0800">
+    <title>TV Patrol Express</title>
+  </programme>
+  <programme channel="a2z" start="20261225174500 +0800" stop="20261225183000 +0800">
+    <title>Minute To Win It</title>
+  </programme>
+  <programme channel="a2z" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>TV Patrol</title>
+  </programme>
+  <programme channel="a2z" start="20261225200000 +0800" stop="20261225204500 +0800">
+    <title>Sigabo</title>
+  </programme>
+  <programme channel="a2z" start="20261225204500 +0800" stop="20261225213000 +0800">
+    <title>The Loyalty Game: Level Up</title>
+  </programme>
+  <programme channel="a2z" start="20261225213000 +0800" stop="20261225221500 +0800">
+    <title>Love at First Spike</title>
+  </programme>
+  <programme channel="a2z" start="20261225221500 +0800" stop="20261225224500 +0800">
+    <title>Breeze By The Sea</title>
+  </programme>
+  <programme channel="a2z" start="20261225224500 +0800" stop="20261225231500 +0800">
+    <title>Balitang A2Z</title>
+  </programme>
+  <programme channel="a2z" start="20261225231500 +0800" stop="20261225234500 +0800">
+    <title>Bro. Eddie Villanueva Classics</title>
+  </programme>
+  <programme channel="anc" start="20261225053000 +0800" stop="20261225060000 +0800">
+    <title>Ride: Fei Originals</title>
+  </programme>
+  <programme channel="anc" start="20261225060000 +0800" stop="20261225070000 +0800">
+    <title>Business Roadshow</title>
+  </programme>
+  <programme channel="anc" start="20261225070000 +0800" stop="20261225073000 +0800">
+    <title>ANC Rundown</title>
+  </programme>
+  <programme channel="anc" start="20261225073000 +0800" stop="20261225080000 +0800">
+    <title>Business Outlook</title>
+  </programme>
+  <programme channel="anc" start="20261225080000 +0800" stop="20261225090000 +0800">
     <title>Headstart with Karen Davila</title>
   </programme>
-  <programme channel="anc" start="20261225020000 +0800" stop="20261225023000 +0800">
-    <title>#NoFilter</title>
+  <programme channel="anc" start="20261225090000 +0800" stop="20261225100000 +0800">
+    <title>Market Edge</title>
   </programme>
-  <programme channel="anc" start="20261225023000 +0800" stop="20261225030000 +0800">
-    <title>My Italy with Margarita</title>
+  <programme channel="anc" start="20261225100000 +0800" stop="20261225103000 +0800">
+    <title>Local Legends</title>
   </programme>
-  <programme channel="anc" start="20261225030000 +0800" stop="20261225033000 +0800">
+  <programme channel="anc" start="20261225103000 +0800" stop="20261225110000 +0800">
+    <title>Hot Copy on Headstart with Karen Davila</title>
+  </programme>
+  <programme channel="anc" start="20261225110000 +0800" stop="20261225113000 +0800">
+    <title>Global Us</title>
+  </programme>
+  <programme channel="anc" start="20261225113000 +0800" stop="20261225120000 +0800">
+    <title>Rev</title>
+  </programme>
+  <programme channel="anc" start="20261225120000 +0800" stop="20261225130000 +0800">
+    <title>Dateline Philippines</title>
+  </programme>
+  <programme channel="anc" start="20261225130000 +0800" stop="20261225140000 +0800">
+    <title>24x24</title>
+  </programme>
+  <programme channel="anc" start="20261225140000 +0800" stop="20261225143000 +0800">
+    <title>In Good Shape</title>
+  </programme>
+  <programme channel="anc" start="20261225143000 +0800" stop="20261225150000 +0800">
+    <title>Dayaw</title>
+  </programme>
+  <programme channel="anc" start="20261225150000 +0800" stop="20261225160000 +0800">
+    <title>Business Roadshow</title>
+  </programme>
+  <programme channel="anc" start="20261225160000 +0800" stop="20261225163000 +0800">
+    <title>Beyond The Exchange</title>
+  </programme>
+  <programme channel="anc" start="20261225163000 +0800" stop="20261225170000 +0800">
+    <title>Tomorrow Today</title>
+  </programme>
+  <programme channel="anc" start="20261225170000 +0800" stop="20261225180000 +0800">
+    <title>Top Story</title>
+  </programme>
+  <programme channel="anc" start="20261225180000 +0800" stop="20261225183000 +0800">
+    <title>LSS: The Martin Nievera Show</title>
+  </programme>
+  <programme channel="anc" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>TV Patrol</title>
+  </programme>
+  <programme channel="anc" start="20261225200000 +0800" stop="20261225203000 +0800">
+    <title>Business Outlook</title>
+  </programme>
+  <programme channel="anc" start="20261225203000 +0800" stop="20261225210000 +0800">
     <title>At The Moment</title>
   </programme>
-  <programme channel="anc" start="20261225033000 +0800" stop="20261225040000 +0800">
-    <title>Casa Daza</title>
+  <programme channel="anc" start="20261225210000 +0800" stop="20261225213000 +0800">
+    <title>The World Tonight</title>
   </programme>
-  <programme channel="anc" start="20261225040000 +0800" stop="20261225043000 +0800">
-    <title>Dwellings</title>
+  <programme channel="anc" start="20261225213000 +0800" stop="20261225220000 +0800">
+    <title>LSS: The Martin Nievera Show</title>
   </programme>
-  <programme channel="anc" start="20261225043000 +0800" stop="20261225050000 +0800">
-    <title>Arts.21</title>
+  <programme channel="anc" start="20261225220000 +0800" stop="20261225223000 +0800">
+    <title>Made in Germany</title>
   </programme>
-  <programme channel="animax" start="20261225000000 +0800" stop="20261225010000 +0800">
-    <title>One Piece: Marineford Arc</title>
+  <programme channel="anc" start="20261225223000 +0800" stop="20261225230000 +0800">
+    <title>Rev</title>
   </programme>
-  <programme channel="animax" start="20261225010000 +0800" stop="20261225020000 +0800">
+  <programme channel="anc" start="20261225230000 +0800" stop="20261226000000 +0800">
+    <title>Chasing Flavors</title>
+  </programme>
+  <programme channel="anc" start="20261226000000 +0800" stop="20261226003000 +0800">
+    <title>The World Tonight</title>
+  </programme>
+  <programme channel="anc" start="20261226003000 +0800" stop="20261226010000 +0800">
+    <title>Insight with April Lee-Tan</title>
+  </programme>
+  <programme channel="anc" start="20261226010000 +0800" stop="20261226020000 +0800">
+    <title>Headstart with Karen Davila</title>
+  </programme>
+  <programme channel="anc" start="20261226020000 +0800" stop="20261226023000 +0800">
+    <title>Local Legends</title>
+  </programme>
+  <programme channel="anc" start="20261226023000 +0800" stop="20261226030000 +0800">
+    <title>On Cue</title>
+  </programme>
+  <programme channel="anc" start="20261226030000 +0800" stop="20261226033000 +0800">
+    <title>EIC on The Move</title>
+  </programme>
+  <programme channel="anc" start="20261226033000 +0800" stop="20261226040000 +0800">
+    <title>At The Moment</title>
+  </programme>
+  <programme channel="anc" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title>Beached</title>
+  </programme>
+  <programme channel="animax" start="20261225050000 +0800" stop="20261225060000 +0800">
     <title>The Vexations Of A Shut-In Vampire Princess</title>
   </programme>
-  <programme channel="animax" start="20261225020000 +0800" stop="20261225030000 +0800">
+  <programme channel="animax" start="20261225060000 +0800" stop="20261225070000 +0800">
     <title>My Love Story With Yamada-Kun at LV999</title>
   </programme>
-  <programme channel="animax" start="20261225030000 +0800" stop="20261225040000 +0800">
-    <title>Wind Breaker</title>
-  </programme>
-  <programme channel="animax" start="20261225040000 +0800" stop="20261225043000 +0800">
+  <programme channel="animax" start="20261225070000 +0800" stop="20261225080000 +0800">
     <title>One Piece: Marineford Arc</title>
   </programme>
-  <programme channel="axn" start="20261225003000 +0800" stop="20261225012500 +0800">
-    <title>FBI: International (Season 4)</title>
+  <programme channel="animax" start="20261225080000 +0800" stop="20261225090000 +0800">
+    <title>Wind Breaker</title>
   </programme>
-  <programme channel="axn" start="20261225012500 +0800" stop="20261225022000 +0800">
+  <programme channel="animax" start="20261225090000 +0800" stop="20261225100000 +0800">
+    <title>My Love Story With Yamada-Kun at LV999</title>
+  </programme>
+  <programme channel="animax" start="20261225100000 +0800" stop="20261225110000 +0800">
+    <title>Kubo Won't Let Me Be Invisible</title>
+  </programme>
+  <programme channel="animax" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="animax" start="20261225120000 +0800" stop="20261225130000 +0800">
+    <title>Wind Breaker</title>
+  </programme>
+  <programme channel="animax" start="20261225130000 +0800" stop="20261225140000 +0800">
+    <title>My Love Story With Yamada-Kun at LV999</title>
+  </programme>
+  <programme channel="animax" start="20261225140000 +0800" stop="20261225150000 +0800">
+    <title>Kubo Won't Let Me Be Invisible</title>
+  </programme>
+  <programme channel="animax" start="20261225150000 +0800" stop="20261225160000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="animax" start="20261225160000 +0800" stop="20261225170000 +0800">
+    <title>My Love Story With Yamada-Kun at LV999</title>
+  </programme>
+  <programme channel="animax" start="20261225170000 +0800" stop="20261225180000 +0800">
+    <title>Kubo Won't Let Me Be Invisible</title>
+  </programme>
+  <programme channel="animax" start="20261225180000 +0800" stop="20261225190000 +0800">
+    <title>My Love Story With Yamada-Kun at LV999</title>
+  </programme>
+  <programme channel="animax" start="20261225190000 +0800" stop="20261225200000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="animax" start="20261225200000 +0800" stop="20261225210000 +0800">
+    <title>Wind Breaker</title>
+  </programme>
+  <programme channel="animax" start="20261225210000 +0800" stop="20261225220000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="animax" start="20261225220000 +0800" stop="20261225230000 +0800">
+    <title>The Vexations Of A Shut-In Vampire Princess</title>
+  </programme>
+  <programme channel="animax" start="20261225230000 +0800" stop="20261226000000 +0800">
+    <title>Wind Breaker</title>
+  </programme>
+  <programme channel="animax" start="20261226000000 +0800" stop="20261226010000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="animax" start="20261226010000 +0800" stop="20261226020000 +0800">
+    <title>The Vexations Of A Shut-In Vampire Princess</title>
+  </programme>
+  <programme channel="animax" start="20261226020000 +0800" stop="20261226030000 +0800">
+    <title>My Love Story With Yamada-Kun at LV999</title>
+  </programme>
+  <programme channel="animax" start="20261226030000 +0800" stop="20261226040000 +0800">
+    <title>Wind Breaker</title>
+  </programme>
+  <programme channel="animax" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title>One Piece: Marineford Arc</title>
+  </programme>
+  <programme channel="axn" start="20261225050500 +0800" stop="20261225060000 +0800">
+    <title>Hudson &amp; Rex (Season 8)</title>
+  </programme>
+  <programme channel="axn" start="20261225060000 +0800" stop="20261225065000 +0800">
     <title>Red Eye (Season 2)</title>
   </programme>
-  <programme channel="axn" start="20261225022000 +0800" stop="20261225031500 +0800">
+  <programme channel="axn" start="20261225065000 +0800" stop="20261225074000 +0800">
     <title>Private Eyes 2</title>
   </programme>
-  <programme channel="axn" start="20261225031500 +0800" stop="20261225034500 +0800">
-    <title>Cyril: Simply Magic</title>
+  <programme channel="axn" start="20261225074000 +0800" stop="20261225082500 +0800">
+    <title>Doc (Season 1)</title>
   </programme>
-  <programme channel="axn" start="20261225034500 +0800" stop="20261225041500 +0800">
+  <programme channel="axn" start="20261225082500 +0800" stop="20261225091500 +0800">
+    <title>Hudson &amp; Rex (Season 8)</title>
+  </programme>
+  <programme channel="axn" start="20261225091500 +0800" stop="20261225101000 +0800">
+    <title>Red Eye (Season 2)</title>
+  </programme>
+  <programme channel="axn" start="20261225101000 +0800" stop="20261225110500 +0800">
+    <title>Private Eyes 2</title>
+  </programme>
+  <programme channel="axn" start="20261225110500 +0800" stop="20261225115500 +0800">
+    <title>FBI: International (Season 4)</title>
+  </programme>
+  <programme channel="axn" start="20261225115500 +0800" stop="20261225124500 +0800">
+    <title>Doc (Season 1)</title>
+  </programme>
+  <programme channel="axn" start="20261225124500 +0800" stop="20261225140500 +0800">
     <title>The Traitors USA 3</title>
   </programme>
-  <programme channel="cinema-one" start="20261225010000 +0800" stop="20261225030000 +0800">
-    <title>Daddy O, Baby O</title>
+  <programme channel="axn" start="20261225140500 +0800" stop="20261225150000 +0800">
+    <title>Red Eye (Season 2)</title>
   </programme>
-  <programme channel="cinema-one" start="20261225030000 +0800" stop="20261225033000 +0800">
-    <title>Hiling</title>
+  <programme channel="axn" start="20261225150000 +0800" stop="20261225155000 +0800">
+    <title>FBI: International (Season 4)</title>
   </programme>
-  <programme channel="jeepney-tv" start="20261225001500 +0800" stop="20261225004500 +0800">
-    <title>Since I Found You</title>
+  <programme channel="axn" start="20261225155000 +0800" stop="20261225164500 +0800">
+    <title>Hudson &amp; Rex (Season 8)</title>
   </programme>
-  <programme channel="jeepney-tv" start="20261225004500 +0800" stop="20261225012000 +0800">
-    <title>Budoy</title>
+  <programme channel="axn" start="20261225164500 +0800" stop="20261225180500 +0800">
+    <title>The Traitors USA 3</title>
   </programme>
-  <programme channel="jeepney-tv" start="20261225012000 +0800" stop="20261225020000 +0800">
+  <programme channel="axn" start="20261225180500 +0800" stop="20261225190000 +0800">
+    <title>Hudson &amp; Rex (Season 8)</title>
+  </programme>
+  <programme channel="axn" start="20261225190000 +0800" stop="20261225213000 +0800">
+    <title>Taiwan Professional Basketball League 2026-27</title>
+  </programme>
+  <programme channel="axn" start="20261225213000 +0800" stop="20261225215000 +0800">
+    <title>Cyril: Simply Magic</title>
+  </programme>
+  <programme channel="axn" start="20261225215000 +0800" stop="20261225233500 +0800">
+    <title>The Super Mario Bros. Movie</title>
+  </programme>
+  <programme channel="axn" start="20261225233500 +0800" stop="20261226003000 +0800">
+    <title>Doc (Season 1)</title>
+  </programme>
+  <programme channel="axn" start="20261226003000 +0800" stop="20261226012500 +0800">
+    <title>FBI: International (Season 4)</title>
+  </programme>
+  <programme channel="axn" start="20261226012500 +0800" stop="20261226022000 +0800">
+    <title>Red Eye (Season 2)</title>
+  </programme>
+  <programme channel="axn" start="20261226022000 +0800" stop="20261226031500 +0800">
+    <title>Private Eyes 2</title>
+  </programme>
+  <programme channel="axn" start="20261226031500 +0800" stop="20261226043500 +0800">
+    <title>The Traitors USA 3</title>
+  </programme>
+  <programme channel="axn" start="20261226043500 +0800" stop="20261226050500 +0800">
+    <title>Hudson &amp; Rex (Season 8)</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225050000 +0800" stop="20261225070000 +0800">
+    <title>Kokey</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225070000 +0800" stop="20261225090000 +0800">
+    <title>Kasal, Kasali, Kasalo</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225090000 +0800" stop="20261225110000 +0800">
+    <title>It Takes A Man And A Woman</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225110000 +0800" stop="20261225130000 +0800">
+    <title>Playmobil: The Movie</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225130000 +0800" stop="20261225150000 +0800">
+    <title>Vince &amp; Kath &amp; James</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225150000 +0800" stop="20261225160000 +0800">
+    <title>The B Side</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225160000 +0800" stop="20261225180000 +0800">
+    <title>The Hows Of Us</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225180000 +0800" stop="20261225200000 +0800">
+    <title>Girl, Boy, Bakla, Tomboy</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225200000 +0800" stop="20261225220000 +0800">
+    <title>The Achy Breaky Hearts</title>
+  </programme>
+  <programme channel="cinema-one" start="20261225220000 +0800" stop="20261226000000 +0800">
+    <title>Ang Panday (2017)</title>
+  </programme>
+  <programme channel="cinema-one" start="20261226000000 +0800" stop="20261226020000 +0800">
+    <title>Dyesebel</title>
+  </programme>
+  <programme channel="cinema-one" start="20261226020000 +0800" stop="20261226040000 +0800">
+    <title>Yakapin Mo Ang Umaga</title>
+  </programme>
+  <programme channel="cinema-one" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title>Blusang Itim</title>
+  </programme>
+  <programme channel="gma" start="20261225053000 +0800" stop="20261225080000 +0800">
+    <title>Unang Hirit</title>
+  </programme>
+  <programme channel="gma" start="20261225080000 +0800" stop="20261225082500 +0800">
+    <title>Slam Dunk</title>
+  </programme>
+  <programme channel="gma" start="20261225082500 +0800" stop="20261225090000 +0800">
+    <title>Kamen Rider Revice</title>
+  </programme>
+  <programme channel="gma" start="20261225090000 +0800" stop="20261225093000 +0800">
+    <title>My Sassy Girl</title>
+  </programme>
+  <programme channel="gma" start="20261225093000 +0800" stop="20261225110000 +0800">
+    <title>Kapuso Movie Festival</title>
+  </programme>
+  <programme channel="gma" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Tiktoclock</title>
+  </programme>
+  <programme channel="gma" start="20261225120000 +0800" stop="20261225143000 +0800">
+    <title>It's Showtime</title>
+  </programme>
+  <programme channel="gma" start="20261225143000 +0800" stop="20261225152000 +0800">
+    <title>Born To Shine</title>
+  </programme>
+  <programme channel="gma" start="20261225152000 +0800" stop="20261225160500 +0800">
+    <title>Delivery Boi</title>
+  </programme>
+  <programme channel="gma" start="20261225160500 +0800" stop="20261225163000 +0800">
+    <title>Fast Talk with Boy Abunda</title>
+  </programme>
+  <programme channel="gma" start="20261225163000 +0800" stop="20261225171000 +0800">
+    <title>Maria Clara At Ibarra</title>
+  </programme>
+  <programme channel="gma" start="20261225171000 +0800" stop="20261225174000 +0800">
+    <title>Arthdal Chronicles</title>
+  </programme>
+  <programme channel="gma" start="20261225174000 +0800" stop="20261225183000 +0800">
+    <title>Family Feud</title>
+  </programme>
+  <programme channel="gma" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>24 Oras</title>
+  </programme>
+  <programme channel="gma" start="20261225200000 +0800" stop="20261225205000 +0800">
+    <title>The Master Cutter</title>
+  </programme>
+  <programme channel="gma" start="20261225205000 +0800" stop="20261225213500 +0800">
+    <title>Task Force Firewall</title>
+  </programme>
+  <programme channel="gma" start="20261225213500 +0800" stop="20261225222000 +0800">
+    <title>Pinoy Big Brother Collab Edition 3.0</title>
+  </programme>
+  <programme channel="gma" start="20261225222000 +0800" stop="20261225230000 +0800">
+    <title>Saksi</title>
+  </programme>
+  <programme channel="gma" start="20261225230000 +0800" stop="20261225233000 +0800">
+    <title>The Kinnaree Conspiracy</title>
+  </programme>
+  <programme channel="gma" start="20261225233000 +0800" stop="20261226000000 +0800">
+    <title>Lovers Of The Red Sky</title>
+  </programme>
+  <programme channel="gtv" start="20261225053000 +0800" stop="20261225090000 +0800">
+    <title>Dobol B TV</title>
+  </programme>
+  <programme channel="gtv" start="20261225090000 +0800" stop="20261225110000 +0800">
+    <title>Cinema G!</title>
+  </programme>
+  <programme channel="gtv" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Balitanghali</title>
+  </programme>
+  <programme channel="gtv" start="20261225120000 +0800" stop="20261225143000 +0800">
+    <title>Noontime Movie Hits</title>
+  </programme>
+  <programme channel="gtv" start="20261225143000 +0800" stop="20261225152000 +0800">
+    <title>Born To Shine</title>
+  </programme>
+  <programme channel="gtv" start="20261225152000 +0800" stop="20261225160500 +0800">
+    <title>Delivery Boi</title>
+  </programme>
+  <programme channel="gtv" start="20261225160500 +0800" stop="20261225163000 +0800">
+    <title>Fast Talk with Boy Abunda</title>
+  </programme>
+  <programme channel="gtv" start="20261225163000 +0800" stop="20261225171000 +0800">
+    <title>Lilet Matias (Attorney-at-Law)</title>
+  </programme>
+  <programme channel="gtv" start="20261225171000 +0800" stop="20261225180000 +0800">
+    <title>Chika Cart</title>
+  </programme>
+  <programme channel="gtv" start="20261225180000 +0800" stop="20261225183000 +0800">
+    <title>Usap-usapan: What We Know So Far</title>
+  </programme>
+  <programme channel="gtv" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>24 Oras</title>
+  </programme>
+  <programme channel="gtv" start="20261225200000 +0800" stop="20261225205000 +0800">
+    <title>The Master Cutter</title>
+  </programme>
+  <programme channel="gtv" start="20261225205000 +0800" stop="20261225223000 +0800">
+    <title>FPJ Sa G! Flicks</title>
+  </programme>
+  <programme channel="gtv" start="20261225223000 +0800" stop="20261225230500 +0800">
+    <title>Task Force Firewall</title>
+  </programme>
+  <programme channel="gtv" start="20261225230500 +0800" stop="20261225232500 +0800">
+    <title>State Of The Nation</title>
+  </programme>
+  <programme channel="gtv" start="20261225232500 +0800" stop="20261225235500 +0800">
+    <title>Now, We Are Breaking Up</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225053000 +0800" stop="20261225060000 +0800">
+    <title>Mag-Agree Tayo</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225060000 +0800" stop="20261225080000 +0800">
+    <title>Treze Mornings</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title>Kalye Sining</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225083000 +0800" stop="20261225090000 +0800">
+    <title>PBBM - RTVM</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225090000 +0800" stop="20261225091500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225091500 +0800" stop="20261225100000 +0800">
+    <title>Mindanow Network Hour</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225100000 +0800" stop="20261225101500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225101500 +0800" stop="20261225120000 +0800">
+    <title>#IPABITAGMO - Sumbungan Ng Sambayanan</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225120000 +0800" stop="20261225121500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225121500 +0800" stop="20261225123000 +0800">
+    <title>PBBM - RTVM</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225123000 +0800" stop="20261225130000 +0800">
+    <title>Sharing ASEAN</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225130000 +0800" stop="20261225140000 +0800">
+    <title>Treze Sa Tanghali</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225140000 +0800" stop="20261225141500 +0800">
+    <title>PCSO Lottery Draw</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225141500 +0800" stop="20261225150000 +0800">
+    <title>PBBM - RTVM</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225150000 +0800" stop="20261225151500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225151500 +0800" stop="20261225160000 +0800">
+    <title>Legally Speaking</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225160000 +0800" stop="20261225161500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225161500 +0800" stop="20261225163000 +0800">
+    <title>Restourant</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225163000 +0800" stop="20261225170000 +0800">
+    <title>PBBM - RTVM</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225170000 +0800" stop="20261225171500 +0800">
+    <title>PCSO Lottery Draw</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225171500 +0800" stop="20261225181500 +0800">
+    <title>Tutok Treze</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225181500 +0800" stop="20261225190000 +0800">
+    <title>Matatanda Ating Mahalin</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225190000 +0800" stop="20261225191500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225191500 +0800" stop="20261225200000 +0800">
+    <title>Chairman's Report With Dante "Klink" Ang</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225200000 +0800" stop="20261225201500 +0800">
+    <title>Treze Express Balita</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225201500 +0800" stop="20261225210000 +0800">
+    <title>Public Matters</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225210000 +0800" stop="20261225213000 +0800">
+    <title>PCSO Lottery Draw</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225213000 +0800" stop="20261225220000 +0800">
+    <title>13 News</title>
+  </programme>
+  <programme channel="ibc-tv-13" start="20261225220000 +0800" stop="20261225223000 +0800">
+    <title>Naked Minds S2</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225052500 +0800" stop="20261225064500 +0800">
+    <title>Los Bastardos</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225064500 +0800" stop="20261225073000 +0800">
+    <title>The Good Son</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225073000 +0800" stop="20261225080000 +0800">
+    <title>Share The Blessing: Kapamilya Simbang Gabi</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225080000 +0800" stop="20261225090000 +0800">
+    <title>Starla</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225090000 +0800" stop="20261225100000 +0800">
+    <title>Magandang Buhay</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225100000 +0800" stop="20261225110000 +0800">
+    <title>May Isang Pangarap</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Aryana</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225120000 +0800" stop="20261225130000 +0800">
+    <title>Lumayo Ka Man Sa Akin</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225130000 +0800" stop="20261225140000 +0800">
+    <title>Be My Lady</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225140000 +0800" stop="20261225143000 +0800">
+    <title>May Minamahal</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225143000 +0800" stop="20261225150000 +0800">
+    <title>Bagito</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225150000 +0800" stop="20261225154500 +0800">
     <title>Darating Ang Umaga</title>
   </programme>
-  <programme channel="jeepney-tv" start="20261225020000 +0800" stop="20261225024500 +0800">
-    <title>Imortal</title>
-  </programme>
-  <programme channel="jeepney-tv" start="20261225024500 +0800" stop="20261225033000 +0800">
-    <title>Dream Dad</title>
-  </programme>
-  <programme channel="jeepney-tv" start="20261225033000 +0800" stop="20261225044500 +0800">
+  <programme channel="jeepney-tv" start="20261225154500 +0800" stop="20261225170000 +0800">
     <title>Vietnam Rose</title>
   </programme>
-  <programme channel="jeepney-tv" start="20261225044500 +0800" stop="20261225051500 +0800">
+  <programme channel="jeepney-tv" start="20261225170000 +0800" stop="20261225174500 +0800">
+    <title>Budoy</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225174500 +0800" stop="20261225183000 +0800">
+    <title>The Better Half</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225183000 +0800" stop="20261225193000 +0800">
+    <title>Los Bastardos</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225193000 +0800" stop="20261225200000 +0800">
     <title>Since I Found You</title>
   </programme>
-  <programme channel="kapamilya-channel" start="20261225020000 +0800" stop="20261225034500 +0800">
+  <programme channel="jeepney-tv" start="20261225200000 +0800" stop="20261225204500 +0800">
+    <title>Dream Dad</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225204500 +0800" stop="20261225213000 +0800">
+    <title>Imortal</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225213000 +0800" stop="20261225220000 +0800">
+    <title>The Good Son</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225220000 +0800" stop="20261225231500 +0800">
+    <title>Vietnam Rose</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261225231500 +0800" stop="20261226001500 +0800">
+    <title>Los Bastardos</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261226001500 +0800" stop="20261226004500 +0800">
+    <title>Since I Found You</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261226004500 +0800" stop="20261226014500 +0800">
+    <title>Home Along Da Riles</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261226014500 +0800" stop="20261226023000 +0800">
+    <title>Oki Doki Doc</title>
+  </programme>
+  <programme channel="jeepney-tv" start="20261226023000 +0800" stop="20261226030000 +0800">
+    <title>Los Bastardos</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225053000 +0800" stop="20261225060000 +0800">
+    <title>Share The Blessing: Kapamilya Simbang Gabi</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225060000 +0800" stop="20261225073000 +0800">
+    <title>School Anywhere sa Kapamilya Channel</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225073000 +0800" stop="20261225080000 +0800">
+    <title>The Flying House</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title>Superbook S5</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225083000 +0800" stop="20261225103000 +0800">
+    <title>Blockbuster Sa Umaga</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225103000 +0800" stop="20261225110000 +0800">
+    <title>Oh My Gan!</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Gandang Mornings with Ate Koring</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225120000 +0800" stop="20261225143000 +0800">
+    <title>It's Showtime</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225143000 +0800" stop="20261225151500 +0800">
+    <title>Mommy Guard</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225151500 +0800" stop="20261225160000 +0800">
+    <title>What Lies Beneath</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225160000 +0800" stop="20261225173000 +0800">
+    <title>Kapamilya Gold Hits</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225173000 +0800" stop="20261225174500 +0800">
+    <title>TV Patrol Express</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225174500 +0800" stop="20261225183000 +0800">
+    <title>Minute To Win It</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>TV Patrol</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225200000 +0800" stop="20261225204500 +0800">
+    <title>Sigabo</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225204500 +0800" stop="20261225213000 +0800">
+    <title>The Loyalty Game: Level Up</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225213000 +0800" stop="20261225221500 +0800">
+    <title>Love at First Spike</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225221500 +0800" stop="20261225224500 +0800">
+    <title>Breeze By The Sea</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225224500 +0800" stop="20261225231500 +0800">
+    <title>The World Tonight</title>
+  </programme>
+  <programme channel="kapamilya-channel" start="20261225231500 +0800" stop="20261226020000 +0800">
     <title>Movie Central Presents</title>
   </programme>
-  <programme channel="kapamilya-channel" start="20261225034500 +0800" stop="20261225041500 +0800">
+  <programme channel="kapamilya-channel" start="20261226020000 +0800" stop="20261226034500 +0800">
     <title>Movie Central Presents</title>
   </programme>
-  <programme channel="net-25" start="20261225000000 +0800" stop="20261225003000 +0800">
-    <title>Ang Iglesia Ni Cristo</title>
+  <programme channel="kapamilya-channel" start="20261226034500 +0800" stop="20261226041500 +0800">
+    <title>Movie Central Presents</title>
   </programme>
-  <programme channel="net-25" start="20261225003000 +0800" stop="20261225010000 +0800">
+  <programme channel="net-25" start="20261225050000 +0800" stop="20261225070000 +0800">
+    <title>Siento Por Siento</title>
+  </programme>
+  <programme channel="net-25" start="20261225070000 +0800" stop="20261225080000 +0800">
+    <title>Love, Tonipet and Everythaaaang!</title>
+  </programme>
+  <programme channel="net-25" start="20261225080000 +0800" stop="20261225100000 +0800">
+    <title>A.S.P.N. Ano Sa Palagay Nyo?</title>
+  </programme>
+  <programme channel="net-25" start="20261225100000 +0800" stop="20261225120000 +0800">
+    <title>Kada Umaga</title>
+  </programme>
+  <programme channel="net-25" start="20261225120000 +0800" stop="20261225123000 +0800">
+    <title>Mata Ng Agila Sa Tanghali</title>
+  </programme>
+  <programme channel="net-25" start="20261225123000 +0800" stop="20261225130000 +0800">
+    <title>You Are My Hero</title>
+  </programme>
+  <programme channel="net-25" start="20261225130000 +0800" stop="20261225133000 +0800">
+    <title>A Date With The Future</title>
+  </programme>
+  <programme channel="net-25" start="20261225133000 +0800" stop="20261225140000 +0800">
+    <title>As Beautiful As You</title>
+  </programme>
+  <programme channel="net-25" start="20261225140000 +0800" stop="20261225143000 +0800">
+    <title>Best Choice Ever</title>
+  </programme>
+  <programme channel="net-25" start="20261225143000 +0800" stop="20261225150000 +0800">
+    <title>Hi Venus</title>
+  </programme>
+  <programme channel="net-25" start="20261225150000 +0800" stop="20261225163000 +0800">
+    <title>Korina Interviews</title>
+  </programme>
+  <programme channel="net-25" start="20261225163000 +0800" stop="20261225180000 +0800">
+    <title>Sa Ganang Mamamayan</title>
+  </programme>
+  <programme channel="net-25" start="20261225180000 +0800" stop="20261225193000 +0800">
+    <title>Mata Ng Agila</title>
+  </programme>
+  <programme channel="net-25" start="20261225193000 +0800" stop="20261225200000 +0800">
+    <title>Wonderful Mama</title>
+  </programme>
+  <programme channel="net-25" start="20261225200000 +0800" stop="20261225203000 +0800">
+    <title>Kimchi Family</title>
+  </programme>
+  <programme channel="net-25" start="20261225203000 +0800" stop="20261225210000 +0800">
+    <title>My Love Madame Butterfly</title>
+  </programme>
+  <programme channel="net-25" start="20261225210000 +0800" stop="20261225213000 +0800">
+    <title>Love In Her Bag</title>
+  </programme>
+  <programme channel="net-25" start="20261225213000 +0800" stop="20261225223000 +0800">
+    <title>Mata Ng Agila International</title>
+  </programme>
+  <programme channel="net-25" start="20261225223000 +0800" stop="20261225230000 +0800">
+    <title>Global Us</title>
+  </programme>
+  <programme channel="net-25" start="20261225230000 +0800" stop="20261226000000 +0800">
+    <title>Open for Business</title>
+  </programme>
+  <programme channel="net-25" start="20261226000000 +0800" stop="20261226003000 +0800">
+    <title>That's in the Bible</title>
+  </programme>
+  <programme channel="net-25" start="20261226003000 +0800" stop="20261226010000 +0800">
     <title>Ang Matuod nga Pagtuo</title>
   </programme>
-  <programme channel="net-25" start="20261225010000 +0800" stop="20261225020000 +0800">
-    <title>Your Light Forever</title>
+  <programme channel="net-25" start="20261226010000 +0800" stop="20261226013000 +0800">
+    <title>INC international Edition</title>
   </programme>
-  <programme channel="net-25" start="20261225020000 +0800" stop="20261225023000 +0800">
+  <programme channel="net-25" start="20261226013000 +0800" stop="20261226020000 +0800">
+    <title>Gabay Sa Mabuting Asal</title>
+  </programme>
+  <programme channel="net-25" start="20261226020000 +0800" stop="20261226023000 +0800">
     <title>Executive News Feature</title>
   </programme>
-  <programme channel="net-25" start="20261225023000 +0800" stop="20261225033000 +0800">
-    <title>INCinema</title>
+  <programme channel="net-25" start="20261226023000 +0800" stop="20261226033000 +0800">
+    <title>Landas Ng Buhay</title>
   </programme>
-  <programme channel="net-25" start="20261225033000 +0800" stop="20261225040000 +0800">
+  <programme channel="net-25" start="20261226033000 +0800" stop="20261226040000 +0800">
     <title>Turning Point</title>
   </programme>
-  <programme channel="net-25" start="20261225040000 +0800" stop="20261225043000 +0800">
-    <title>INC Shows</title>
+  <programme channel="net-25" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title>#Panatag</title>
   </programme>
-  <programme channel="pbo" start="20261225013000 +0800" stop="20261225033000 +0800">
-    <title>Tusong Twosome</title>
+  <programme channel="net-25" start="20261226043000 +0800" stop="20261226043000 +0800">
+    <title>Lingap Stories</title>
   </programme>
-  <programme channel="pbo" start="20261225033000 +0800" stop="20261225040000 +0800">
+  <programme channel="net-25" start="20261226043000 +0800" stop="20261226050000 +0800">
+    <title>Pundasyon</title>
+  </programme>
+  <programme channel="pbo" start="20261225033000 +0800" stop="20261225054500 +0800">
     <title>Seven Sundays</title>
   </programme>
-  <programme channel="solar-flix" start="20261225000000 +0800" stop="20261225010000 +0800">
-    <title>A Kiss in The Rain</title>
+  <programme channel="pbo" start="20261225054500 +0800" stop="20261225071500 +0800">
+    <title>Keka</title>
   </programme>
-  <programme channel="solar-flix" start="20261225010000 +0800" stop="20261225020000 +0800">
-    <title>A Kiss in The Rain</title>
+  <programme channel="pbo" start="20261225071500 +0800" stop="20261225090000 +0800">
+    <title>Real Life Fiction</title>
   </programme>
-  <programme channel="solar-flix" start="20261225020000 +0800" stop="20261225040000 +0800">
-    <title>Isla Paraiso</title>
+  <programme channel="pbo" start="20261225090000 +0800" stop="20261225110000 +0800">
+    <title>Love Notes</title>
   </programme>
-  <programme channel="solar-flix" start="20261225040000 +0800" stop="20261225043000 +0800">
+  <programme channel="pbo" start="20261225110000 +0800" stop="20261225131500 +0800">
+    <title>Miracle In Cell No.7</title>
+  </programme>
+  <programme channel="pbo" start="20261225131500 +0800" stop="20261225153000 +0800">
+    <title>Basta Ikaw Nanginginig Pa</title>
+  </programme>
+  <programme channel="pbo" start="20261225153000 +0800" stop="20261225173000 +0800">
+    <title>Captain Barbell</title>
+  </programme>
+  <programme channel="pbo" start="20261225173000 +0800" stop="20261225193000 +0800">
+    <title>Praybeyt Benjamin</title>
+  </programme>
+  <programme channel="pbo" start="20261225193000 +0800" stop="20261225213000 +0800">
+    <title>Unforgettable (2017)</title>
+  </programme>
+  <programme channel="pbo" start="20261225213000 +0800" stop="20261225233000 +0800">
+    <title>Roadtrip</title>
+  </programme>
+  <programme channel="pbo" start="20261225233000 +0800" stop="20261226013000 +0800">
+    <title>366</title>
+  </programme>
+  <programme channel="pbo" start="20261226013000 +0800" stop="20261226033000 +0800">
+    <title>Will You Be My Ex?</title>
+  </programme>
+  <programme channel="pbo" start="20261226033000 +0800" stop="20261226040000 +0800">
+    <title>Tag-init</title>
+  </programme>
+  <programme channel="ptv" start="20261225053000 +0800" stop="20261225060000 +0800">
+    <title>PBBM Bloc</title>
+  </programme>
+  <programme channel="ptv" start="20261225060000 +0800" stop="20261225080000 +0800">
+    <title>Rise and Shine Pilipinas</title>
+  </programme>
+  <programme channel="ptv" start="20261225080000 +0800" stop="20261225090000 +0800">
+    <title>PTV Sports</title>
+  </programme>
+  <programme channel="ptv" start="20261225090000 +0800" stop="20261225100000 +0800">
+    <title>Presidential Coverage</title>
+  </programme>
+  <programme channel="ptv" start="20261225100000 +0800" stop="20261225110000 +0800">
+    <title>Radyo Publiko Serbisyo</title>
+  </programme>
+  <programme channel="ptv" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>In Person</title>
+  </programme>
+  <programme channel="ptv" start="20261225120000 +0800" stop="20261225130000 +0800">
+    <title>Bagong Pilipinas Ngayon</title>
+  </programme>
+  <programme channel="ptv" start="20261225130000 +0800" stop="20261225140000 +0800">
+    <title>Sentro Balita</title>
+  </programme>
+  <programme channel="ptv" start="20261225140000 +0800" stop="20261225141500 +0800">
+    <title>Presidential Coverage</title>
+  </programme>
+  <programme channel="ptv" start="20261225141500 +0800" stop="20261225150000 +0800">
+    <title>Stories From The Grid</title>
+  </programme>
+  <programme channel="ptv" start="20261225150000 +0800" stop="20261225160000 +0800">
+    <title>Presidential Coverage</title>
+  </programme>
+  <programme channel="ptv" start="20261225160000 +0800" stop="20261225163000 +0800">
+    <title>Kangrunaan A Damag</title>
+  </programme>
+  <programme channel="ptv" start="20261225163000 +0800" stop="20261225170000 +0800">
+    <title>Presidential Coverage</title>
+  </programme>
+  <programme channel="ptv" start="20261225170000 +0800" stop="20261225180000 +0800">
+    <title>PTV News Mindanao</title>
+  </programme>
+  <programme channel="ptv" start="20261225180000 +0800" stop="20261225190000 +0800">
+    <title>Ulat Bayan</title>
+  </programme>
+  <programme channel="ptv" start="20261225190000 +0800" stop="20261225200000 +0800">
+    <title>In Person</title>
+  </programme>
+  <programme channel="ptv" start="20261225200000 +0800" stop="20261225210000 +0800">
+    <title>Larry Gadon Live</title>
+  </programme>
+  <programme channel="ptv" start="20261225210000 +0800" stop="20261225220000 +0800">
+    <title>PTV News Tonight</title>
+  </programme>
+  <programme channel="ptv" start="20261225220000 +0800" stop="20261225230000 +0800">
+    <title>Bagong Pilipinas Ngayon</title>
+  </programme>
+  <programme channel="ptv" start="20261225230000 +0800" stop="20261225233000 +0800">
+    <title>PTV Sports</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225040000 +0800" stop="20261225060000 +0800">
     <title>Iskorokotoy</title>
   </programme>
-  <programme channel="tv5" start="20261225000000 +0800" stop="20261225043000 +0800">
+  <programme channel="solar-flix" start="20261225060000 +0800" stop="20261225080000 +0800">
+    <title>Sa Akin Ang Iyong Katawan</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225080000 +0800" stop="20261225100000 +0800">
+    <title>Mumbai Love</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225100000 +0800" stop="20261225110000 +0800">
+    <title>A Kiss in The Rain</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Endless Love</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225120000 +0800" stop="20261225130000 +0800">
+    <title>Rebelde</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225130000 +0800" stop="20261225133000 +0800">
+    <title>Heneral Tuna</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225133000 +0800" stop="20261225140000 +0800">
+    <title>E Novation TV</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225140000 +0800" stop="20261225160000 +0800">
+    <title>Pandoy, Ang Alalay Ng Panday</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225160000 +0800" stop="20261225170000 +0800">
+    <title>A Kiss in The Rain</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225170000 +0800" stop="20261225180000 +0800">
+    <title>Endless Love</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225180000 +0800" stop="20261225200000 +0800">
+    <title>Abracadabra</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225200000 +0800" stop="20261225210000 +0800">
+    <title>Rebelde</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225210000 +0800" stop="20261225220000 +0800">
+    <title>Endless Love</title>
+  </programme>
+  <programme channel="solar-flix" start="20261225220000 +0800" stop="20261226000000 +0800">
+    <title>Syota ng Bayan</title>
+  </programme>
+  <programme channel="solar-flix" start="20261226000000 +0800" stop="20261226020000 +0800">
+    <title>Three Men And A Lola</title>
+  </programme>
+  <programme channel="solar-flix" start="20261226020000 +0800" stop="20261226040000 +0800">
+    <title>Heartache City</title>
+  </programme>
+  <programme channel="solar-flix" start="20261226040000 +0800" stop="20261226043000 +0800">
+    <title>Colossal</title>
+  </programme>
+  <programme channel="tv5" start="20261225053000 +0800" stop="20261225080000 +0800">
+    <title>Frontline Sa Umaga</title>
+  </programme>
+  <programme channel="tv5" start="20261225080000 +0800" stop="20261225083000 +0800">
+    <title>Chibi Maruko Chan</title>
+  </programme>
+  <programme channel="tv5" start="20261225083000 +0800" stop="20261225103000 +0800">
+    <title>Blockbuster Sa Umaga</title>
+  </programme>
+  <programme channel="tv5" start="20261225103000 +0800" stop="20261225110000 +0800">
+    <title>Frontline Express Live</title>
+  </programme>
+  <programme channel="tv5" start="20261225110000 +0800" stop="20261225120000 +0800">
+    <title>Gandang Mornings with Ate Koring</title>
+  </programme>
+  <programme channel="tv5" start="20261225120000 +0800" stop="20261225143000 +0800">
+    <title>Eat Bulaga</title>
+  </programme>
+  <programme channel="tv5" start="20261225143000 +0800" stop="20261225151500 +0800">
+    <title>Mommy Guard</title>
+  </programme>
+  <programme channel="tv5" start="20261225151500 +0800" stop="20261225160000 +0800">
+    <title>Frontline Express PM</title>
+  </programme>
+  <programme channel="tv5" start="20261225160000 +0800" stop="20261225164500 +0800">
+    <title>Suntok Sa Buwan</title>
+  </programme>
+  <programme channel="tv5" start="20261225164500 +0800" stop="20261225173000 +0800">
+    <title>Knight Rider</title>
+  </programme>
+  <programme channel="tv5" start="20261225173000 +0800" stop="20261225180000 +0800">
+    <title>Felina: Prinsesa Ng Mga Pusa</title>
+  </programme>
+  <programme channel="tv5" start="20261225180000 +0800" stop="20261225183000 +0800">
+    <title>Frontline Pilipinas: Una Sa Lahat</title>
+  </programme>
+  <programme channel="tv5" start="20261225183000 +0800" stop="20261225200000 +0800">
+    <title>Frontline Pilipinas</title>
+  </programme>
+  <programme channel="tv5" start="20261225200000 +0800" stop="20261225204500 +0800">
+    <title>Sigabo</title>
+  </programme>
+  <programme channel="tv5" start="20261225204500 +0800" stop="20261225213000 +0800">
+    <title>The Loyalty Game: Level Up</title>
+  </programme>
+  <programme channel="tv5" start="20261225213000 +0800" stop="20261225221500 +0800">
+    <title>Love at First Spike</title>
+  </programme>
+  <programme channel="tv5" start="20261225221500 +0800" stop="20261225224500 +0800">
+    <title>Frontline Tonight</title>
+  </programme>
+  <programme channel="tv5" start="20261225224500 +0800" stop="20261226000000 +0800">
+    <title>Mga Nagbabagang Bulaklak</title>
+  </programme>
+  <programme channel="tv5" start="20261226000000 +0800" stop="20261226003000 +0800">
     <title>Oras Ng Himala</title>
   </programme>
-  <programme channel="tv5" start="20261225043000 +0800" stop="20261225050000 +0800">
-    <title>Mga Kwentong MX3</title>
-  </programme>
-  <programme channel="viva-cinema" start="20261225000000 +0800" stop="20261225020000 +0800">
-    <title>Okey Si Ma'am</title>
-  </programme>
-  <programme channel="viva-cinema" start="20261225020000 +0800" stop="20261225040000 +0800">
-    <title>Teacher, Teacher I Love You</title>
-  </programme>
-  <programme channel="viva-cinema" start="20261225040000 +0800" stop="20261225043000 +0800">
+  <programme channel="viva-cinema" start="20261225040000 +0800" stop="20261225060000 +0800">
     <title>Bokyo</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225060000 +0800" stop="20261225080000 +0800">
+    <title>Ang Erpat Kong Astig</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225080000 +0800" stop="20261225100000 +0800">
+    <title>Markadong Hudas</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225100000 +0800" stop="20261225120000 +0800">
+    <title>Huminga Kana Hangga't Gusto Mo</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225120000 +0800" stop="20261225140000 +0800">
+    <title>Agaw Armas</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225140000 +0800" stop="20261225160000 +0800">
+    <title>Batangueño Kabitenyo</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225160000 +0800" stop="20261225180000 +0800">
+    <title>Megamol</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225180000 +0800" stop="20261225200000 +0800">
+    <title>Pandoy, Ang Alalay Ng Panday</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225200000 +0800" stop="20261225221500 +0800">
+    <title>Bagets</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261225221500 +0800" stop="20261226003000 +0800">
+    <title>Bagets 2</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261226003000 +0800" stop="20261226021500 +0800">
+    <title>Hiram Na Mukha</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261226021500 +0800" stop="20261226041500 +0800">
+    <title>Maruja</title>
+  </programme>
+  <programme channel="viva-cinema" start="20261226041500 +0800" stop="20261226044500 +0800">
+    <title>Bawal Na Halik</title>
   </programme>
 </tv>

@@ -3,10 +3,10 @@ EPG merge report
 cignal-epg.xml: 65 channels, 9068 programmes
 clickthecity_epg.xml: 16 channels, 351 programmes
 dzmm.xml: 1 channels, 137 programmes
-amazon.xml: 1158 channels, 13896 programmes
-epg_ripper_US2.xml.gz: 793 channels, 81861 programmes
-epg_ripper_CA2.xml.gz: 696 channels, 66511 programmes
-epg_ripper_UK1.xml.gz: 487 channels, 40859 programmes
+amazon.xml: 711 channels, 8383 programmes
+epg_ripper_US2.xml.gz: 793 channels, 82199 programmes
+epg_ripper_CA2.xml.gz: 696 channels, 67336 programmes
+epg_ripper_UK1.xml.gz: 487 channels, 41099 programmes
 
 Channel IDs renamed due to clashes: 8
   [cignal-epg.xml] a2z -> a2z.cignal
@@ -17,5 +17,5 @@ Channel IDs renamed due to clashes: 8
   [clickthecity_epg.xml] animax -> animax.click
   [clickthecity_epg.xml] axn -> axn.click
   [clickthecity_epg.xml] tv5 -> tv5.click
-Exact duplicate channels dropped:   57
-Exact duplicate programmes dropped: 988
+Exact duplicate channels dropped:   42
+Exact duplicate programmes dropped: 867
